@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block title %}Payment Success{% endblock %}
+
+{% block content %}
+<div class="container mt-5 text-center">
+    <h2 class="text-success">Payment Successful!</h2>
+    <p>Your payment was processed successfully. Thank you for your purchase.</p>
+    <p>Session ID: {{ session.id }}</p>
+    <p>Payment Status: {{ session.payment_status }}</p>
+    <a href="{% url 'product_list' %}" class="btn btn-primary mt-3">Continue Shopping</a>
+</div>
+{% endblock %}

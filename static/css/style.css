@@ -1,0 +1,82 @@
+/* General Body Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header Styles */
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between; /* Space out items */
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.brand-container {
+    flex-grow: 1; /* Allow it to take up available space */
+    text-align: center; /* Center content within the container */
+}
+
+header .logo {
+    height: 40px; /* Adjust as needed */
+    vertical-align: middle; /* Align logo with text */
+    margin-right: 10px; /* Add some space back between logo and text */
+}
+
+.site-name {
+    font-size: 2.5em; /* Increased font size */
+    font-family: 'Georgia', serif; /* Changed font family */
+    color: #fff; /* Ensure text color is visible */
+    margin: 0;
+    vertical-align: middle;
+    display: inline-block;
+}
+
+.nav-links { /* New class for the ul element */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 20px; /* Add margin back for spacing between nav items */
+}
+
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Main Content Styles */
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer Styles */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}

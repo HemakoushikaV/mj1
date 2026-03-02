@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container">
+    <div class="row">
+        <div class="col-md-8 offset-md-2">
+            <h2 class="mt-4">{{ product.name }}</h2>
+            {% if product.image %}
+                <img src="{{ product.image.url }}" class="img-fluid mb-4" alt="{{ product.name }}">
+            {% endif %}
+            <p><strong>Category:</strong> {{ product.category.name }}</p>
+            <p><strong>Price:</strong> ${{ product.price }}</p>
+            <p>{{ product.description }}</p>
+            <a href="{% url 'product_list' %}" class="btn btn-secondary">Back to Products</a>
+        </div>
+    </div>
+</div>
+{% endblock %}
